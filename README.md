@@ -1,9 +1,9 @@
 <!-- ======================= HEADER ======================= -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=210&section=header&text=Aaryan%20Johri&fontSize=54&fontColor=00E599&fontAlignY=38&desc=B.Tech%20CSE%20%40%20VJTI%20Mumbai%20%E2%80%A2%20Optimization%20%E2%80%A2%20Multi-Agent%20AI%20%E2%80%A2%20Open%20Source&descSize=18&descColor=00E599&descAlignY=60" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Aaryan%20Johri&fontSize=54&fontColor=00E599&fontAlignY=38&desc=B.Tech%20CSE%20%40%20VJTI%20Mumbai%20%E2%80%A2%20Optimization%20%E2%80%A2%20Multi-Agent%20AI%20%E2%80%A2%20Open%20Source&descSize=18&descColor=00E599&descAlignY=60" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00E599&center=true&vCenter=true&width=760&height=40&lines=Building+real-time+rail+dispatch+optimizers;Contributing+to+Gazebo+Sim+%28Open+Robotics%29;Shipping+multi-agent+developer+tools;Codeforces+Pupil+%7C+750%2B+problems+solved" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=00E599&center=true&vCenter=true&width=820&height=40&lines=Built+TRAC%3A+a+real-time+rail+dispatch+optimizer;Contributing+to+Gazebo+Sim+%28Open+Robotics%29;Exploring+AI+infra+%26+LLM+inference+optimization;Codeforces+Pupil+%7C+750%2B+problems+solved" alt="typing" />
 
 <br/><br/>
 
@@ -21,7 +21,8 @@
 
 - 🎓 **Education:** 2nd-year B.Tech in **Computer Engineering** at **Veermata Jijabai Technological Institute (VJTI), Mumbai**, CGPA **9.27**
 - ⚡ **Core Focus:** Constraint optimization (OR-Tools CP-SAT), multi-agent LLM systems, and real-time full-stack dashboards
-- 🤖 **Open Source:** Contributor to **Open Robotics / Gazebo Sim** (C++, CMake, CI), 2 PRs, 5 PRs reviewed, and tester for **OpenScienceLabs / HiperHealth**
+- 🤖 **Open Source:** Contributor to **Open Robotics / Gazebo Sim** (C++, CMake, CI; 2 PRs, 5 reviewed) and **OpenScienceLabs / HiperHealth** (end-to-end testing and issue reporting with maintainers)
+- 🔬 **Currently Exploring:** **AI infrastructure and LLM inference optimization**, including GPU performance and KV-cache efficiency
 - 🏆 **Competitive Programming:** Codeforces **Pupil**, CodeChef 2★ (rank **733 / 20,000+**), **750+** problems solved
 - 🧑‍🏫 **Community:** Volunteer mentor at VJTI (Community of Coders, Project X), teaching Git and AI basics to juniors
 
@@ -41,6 +42,7 @@
 | **Optimization & Systems** | Google OR-Tools (CP-SAT), CMake, Linux, Gazebo Sim, SDF |
 | **Full-Stack** | React, TypeScript, FastAPI, Express, Node.js, WebSockets |
 | **AI / Agents** | LangGraph, LangChain, MCP, Tree-Sitter |
+| **Exploring** | LLM inference optimization, GPU performance, KV-cache efficiency |
 | **Security & Testing** | AWS Cedar, pytest, CI debugging, Docker |
 | **Data** | NumPy, Pandas |
 
@@ -136,4 +138,4 @@
 - ✉️ **Email:** [82aaryan@gmail.com](mailto:82aaryan@gmail.com)
 - 🏛️ **Campus:** Veermata Jijabai Technological Institute (VJTI), Mumbai
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=footer" width="100%" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer" width="100%" alt="footer" />
